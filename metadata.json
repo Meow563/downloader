@@ -1,0 +1,5 @@
+{
+  "name": "FreelanceMatch",
+  "description": "A professional Tinder-like platform for freelancing job matching. Freelancers swipe on jobs, Clients swipe on talent. Features role-based flows, real-time matching, and an AI industry news feed.",
+  "requestFramePermissions": []
+}
